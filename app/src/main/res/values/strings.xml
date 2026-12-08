@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">To-Do</string>
+    <string name="top_bar_title_remaining">To-Do (%1$d left)</string>
+    <string name="new_task_placeholder">New task</string>
+    <string name="add_task_content_description">Add task</string>
+    <string name="delete_task_content_description">Delete task %1$s</string>
+    <string name="toggle_task_content_description">Toggle completion for %1$s</string>
+    <string name="swipe_delete_label">Delete</string>
+    <string name="empty_state_title">Nothing to do. Add a task!</string>
+    <string name="empty_state_subtitle">Type a task above and tap add. Check off finished items or swipe to delete.</string>
+    <string name="empty_filter_active_title">All tasks completed</string>
+    <string name="empty_filter_active_subtitle">Every task on your list is checked off. Add a new one anytime.</string>
+    <string name="empty_filter_completed_title">No completed tasks yet</string>
+    <string name="empty_filter_completed_subtitle">Check off any task to mark it as done.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_completed">Done</string>
+    <string name="clear_completed_action">Clear done</string>
+    <string name="snackbar_task_deleted">Task deleted</string>
+    <string name="snackbar_undo">Undo</string>
+    <string name="error_load_tasks">Could not load your tasks.</string>
+    <string name="retry_action">Retry</string>
+    <string name="auth_headline">Stay focused on what matters</string>
+    <string name="auth_subtitle">Sign in with Google to keep your to-do list securely synced across sessions and devices.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_sign_out">Sign out</string>
+    <string name="auth_account_menu_description">Account options</string>
+    <string name="auth_signed_in_as">Signed in as %1$s</string>
+    <string name="task_char_limit_error">Keep tasks under %1$d characters.</string>
+    <string name="loading_tasks_description">Loading tasks</string>
+</resources>

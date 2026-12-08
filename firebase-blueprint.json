@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "Todo": {
+      "title": "Todo",
+      "description": "A single user-owned to-do task with completion state and server timestamps.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID of the user who owns this task."
+        },
+        "title": {
+          "type": "string",
+          "description": "Trimmed, non-empty task description (1 to 200 characters)."
+        },
+        "done": {
+          "type": "boolean",
+          "description": "Whether the task has been completed."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last modification timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "done",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/todos/{todoId}": {
+      "schema": {
+        "$ref": "#/entities/Todo"
+      },
+      "description": "User-scoped subcollection storing individual To-Do tasks isolated per authenticated user."
+    }
+  }
+}

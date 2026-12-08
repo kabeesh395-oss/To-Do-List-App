@@ -1,0 +1,6 @@
+{
+  "name": "To-Do",
+  "description": "A Material Design 3 to-do list app to add, complete, and swipe-to-delete tasks with a live remaining counter and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
